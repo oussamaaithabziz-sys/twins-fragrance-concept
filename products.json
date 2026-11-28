@@ -1,0 +1,80 @@
+[
+  {
+    "id": "creed-aventus-10ml",
+    "name": "Aventus",
+    "house": "Creed",
+    "category": "Niche",
+    "volume": "10 ml",
+    "price": 400,
+    "image": "assets/creed-aventus-10ml.webp",
+    "source": "https://twinfragrance.shop/products/creed-aventus-10ml",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/9AB4DFEB-FD66-46DD-98A3-6A8255E04BA7.png?v=1759527511",
+    "originalTitle": "CREED AVENTUS 10ML",
+    "recordedAt": "2026-11-28"
+  },
+  {
+    "id": "baccarat-rouge-540-10ml",
+    "name": "Baccarat Rouge 540",
+    "house": "Maison Francis Kurkdjian",
+    "category": "Niche",
+    "volume": "10 ml",
+    "price": 500,
+    "image": "assets/baccarat-rouge-540-10ml.webp",
+    "source": "https://twinfragrance.shop/products/baccarat-rouge-540-10ml",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3490.png?v=1766150335",
+    "originalTitle": "BACCARAT ROUGE 540 10ML",
+    "recordedAt": "2026-11-28"
+  },
+  {
+    "id": "pacific-chill-louis-vuitton-10ml",
+    "name": "Pacific Chill",
+    "house": "Louis Vuitton",
+    "category": "Niche",
+    "volume": "10 ml",
+    "price": 550,
+    "image": "assets/pacific-chill-louis-vuitton-10ml.webp",
+    "source": "https://twinfragrance.shop/products/pacific-chill-louis-vuitton-10ml",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/3CDA3BF0-D0F3-4949-918C-C0D42CA4B2EF.png?v=1759703432",
+    "originalTitle": "PACIFIC CHILL LOUIS VUITTON 10ML",
+    "recordedAt": "2026-11-28"
+  },
+  {
+    "id": "naxos-by-xerjoff-10ml",
+    "name": "Naxos",
+    "house": "Xerjoff",
+    "category": "Niche",
+    "volume": "10 ml",
+    "price": 350,
+    "image": "assets/naxos-by-xerjoff-10ml.webp",
+    "source": "https://twinfragrance.shop/products/naxos-by-xerjoff-10ml",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/BAF433D1-A75C-4649-8E9C-D9BE5F891B66.png?v=1759528022",
+    "originalTitle": "NAXOS BY XERJOFF 10ML",
+    "recordedAt": "2026-11-28"
+  },
+  {
+    "id": "delina-exclusif-10ml",
+    "name": "Delina Exclusif",
+    "house": "Parfums de Marly",
+    "category": "Femme",
+    "volume": "10 ml",
+    "price": 400,
+    "image": "assets/delina-exclusif-10ml.webp",
+    "source": "https://twinfragrance.shop/products/delina-exclusif-10ml",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/16896CBE-9E10-449C-8336-CCBAB38E4740.png?v=1759695994",
+    "originalTitle": "DELINA EXCLUSIF 10ML",
+    "recordedAt": "2026-11-28"
+  },
+  {
+    "id": "libre-intense-10ml",
+    "name": "Libre Intense",
+    "house": "Yves Saint Laurent",
+    "category": "Femme",
+    "volume": "10 ml",
+    "price": 100,
+    "image": "assets/libre-intense-10ml.webp",
+    "source": "https://twinfragrance.shop/products/libre-intense-10ml",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/F2685DD6-2623-43A3-AF62-03C8137EFE6C.png?v=1759694487",
+    "originalTitle": "LIBRE INTENSE 10ML",
+    "recordedAt": "2026-11-28"
+  }
+]

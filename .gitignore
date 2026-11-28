@@ -1,0 +1,6 @@
+.env*
+.vercel/
+node_modules/
+assets/original-*
+*.log
+.DS_Store
