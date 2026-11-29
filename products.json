@@ -1,80 +1,3909 @@
 [
   {
-    "id": "creed-aventus-10ml",
-    "name": "Aventus",
-    "house": "Creed",
-    "category": "Niche",
-    "volume": "10 ml",
-    "price": 400,
-    "image": "assets/creed-aventus-10ml.webp",
-    "source": "https://twinfragrance.shop/products/creed-aventus-10ml",
-    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/9AB4DFEB-FD66-46DD-98A3-6A8255E04BA7.png?v=1759527511",
-    "originalTitle": "CREED AVENTUS 10ML",
-    "recordedAt": "2026-11-28"
+    "id": "untitled-24-nov-at-6-12-pm",
+    "name": "ARABIAN TONKA 10 ML +LIQUID BRUN 10ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 130,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/untitled-24-nov-at-6-12-pm.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/89FD4B24-F7D6-42CB-862A-810CECD39BDA.jpg?v=1795543994",
+    "source": "https://twinfragrance.shop/products/untitled-24-nov-at-6-12-pm",
+    "recordedAt": "2026-11-29"
   },
   {
-    "id": "baccarat-rouge-540-10ml",
-    "name": "Baccarat Rouge 540",
-    "house": "Maison Francis Kurkdjian",
-    "category": "Niche",
+    "id": "arabian-tonca-10-ml",
+    "name": "ARABIANS TONKA 10 ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "10-ml-hommes"
+    ],
     "volume": "10 ml",
-    "price": 500,
-    "image": "assets/baccarat-rouge-540-10ml.webp",
-    "source": "https://twinfragrance.shop/products/baccarat-rouge-540-10ml",
-    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3490.png?v=1766150335",
-    "originalTitle": "BACCARAT ROUGE 540 10ML",
-    "recordedAt": "2026-11-28"
+    "price": 100,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/arabian-tonca-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0549.png?v=1759489307",
+    "source": "https://twinfragrance.shop/products/arabian-tonca-10-ml",
+    "recordedAt": "2026-11-29"
   },
   {
-    "id": "pacific-chill-louis-vuitton-10ml",
-    "name": "Pacific Chill",
-    "house": "Louis Vuitton",
-    "category": "Niche",
+    "id": "le-male-le-parfum-10ml",
+    "name": "LE MALE LE PARFUM 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "10-ml-hommes"
+    ],
     "volume": "10 ml",
-    "price": 550,
-    "image": "assets/pacific-chill-louis-vuitton-10ml.webp",
-    "source": "https://twinfragrance.shop/products/pacific-chill-louis-vuitton-10ml",
-    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/3CDA3BF0-D0F3-4949-918C-C0D42CA4B2EF.png?v=1759703432",
-    "originalTitle": "PACIFIC CHILL LOUIS VUITTON 10ML",
-    "recordedAt": "2026-11-28"
+    "price": 80,
+    "compareAt": 135,
+    "available": true,
+    "image": "assets/catalog/le-male-le-parfum-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0612.png?v=1759517742",
+    "source": "https://twinfragrance.shop/products/le-male-le-parfum-10ml",
+    "recordedAt": "2026-11-29"
   },
   {
-    "id": "naxos-by-xerjoff-10ml",
-    "name": "Naxos",
-    "house": "Xerjoff",
-    "category": "Niche",
+    "id": "le-male-elixir-10ml",
+    "name": "MALE ELIXIR 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "10-ml-hommes"
+    ],
     "volume": "10 ml",
-    "price": 350,
-    "image": "assets/naxos-by-xerjoff-10ml.webp",
-    "source": "https://twinfragrance.shop/products/naxos-by-xerjoff-10ml",
-    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/BAF433D1-A75C-4649-8E9C-D9BE5F891B66.png?v=1759528022",
-    "originalTitle": "NAXOS BY XERJOFF 10ML",
-    "recordedAt": "2026-11-28"
+    "price": 100,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/le-male-elixir-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/5BFE8837-D9B7-40D6-B9B3-4229D63909DD.png?v=1759527824",
+    "source": "https://twinfragrance.shop/products/le-male-elixir-10ml",
+    "recordedAt": "2026-11-29"
   },
   {
-    "id": "delina-exclusif-10ml",
-    "name": "Delina Exclusif",
-    "house": "Parfums de Marly",
-    "category": "Femme",
+    "id": "ultra-male-10ml",
+    "name": "ULTRA MALE 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "10-ml-hommes"
+    ],
     "volume": "10 ml",
-    "price": 400,
-    "image": "assets/delina-exclusif-10ml.webp",
-    "source": "https://twinfragrance.shop/products/delina-exclusif-10ml",
-    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/16896CBE-9E10-449C-8336-CCBAB38E4740.png?v=1759695994",
-    "originalTitle": "DELINA EXCLUSIF 10ML",
-    "recordedAt": "2026-11-28"
+    "price": 80,
+    "compareAt": 130,
+    "available": true,
+    "image": "assets/catalog/ultra-male-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0630.png?v=1759518351",
+    "source": "https://twinfragrance.shop/products/ultra-male-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "ateeq-nusuk-dupe-naxos",
+    "name": "ATEEQ 100 ML NUSUK DUPE NAXOS",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 280,
+    "compareAt": 320,
+    "available": true,
+    "image": "assets/catalog/ateeq-nusuk-dupe-naxos.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-5824.jpg?v=1789907291",
+    "source": "https://twinfragrance.shop/products/ateeq-nusuk-dupe-naxos",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "male-elxir-10-ml-arabian-tonka-10-ml",
+    "name": "MALE ELXIR 10 ML ARABIAN TONKA 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 200,
+    "compareAt": 250,
+    "available": true,
+    "image": "assets/catalog/male-elxir-10-ml-arabian-tonka-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/WhatsAppImage2026-11-16at9.39.29PM.jpg?v=1794865300",
+    "source": "https://twinfragrance.shop/products/male-elxir-10-ml-arabian-tonka-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "armani-code-parfum-10-ml-tonka-10-ml-male-elxir-10-ml",
+    "name": "CODE PARFUM 10 ML + TONKA 10 ML + MALE ELXIR  10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml + 10 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/armani-code-parfum-10-ml-tonka-10-ml-male-elxir-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/4273E2E3-C3FD-4831-839B-376E2AD0AEBE.jpg?v=1794660545",
+    "source": "https://twinfragrance.shop/products/armani-code-parfum-10-ml-tonka-10-ml-male-elxir-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "king-paradise",
+    "name": "KING PARADISE 100 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 140,
+    "compareAt": 200,
+    "available": true,
+    "image": "assets/catalog/king-paradise.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1280.jpg?v=1781206320",
+    "source": "https://twinfragrance.shop/products/king-paradise",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "prada-paradox-10ml-burberry-her-10ml",
+    "name": "PRADA PARADOX 10ML +BURBERRY HER 10ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "pack-decante-gratuite-femmes"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 200,
+    "compareAt": 350,
+    "available": true,
+    "image": "assets/catalog/prada-paradox-10ml-burberry-her-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1719.jpg?v=1766622337",
+    "source": "https://twinfragrance.shop/products/prada-paradox-10ml-burberry-her-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "kayali-28-10ml-light-blue-10-ml",
+    "name": "KAYALI 28 10ML + LIGHT BLUE 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "pack-decante-gratuite-femmes"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 200,
+    "compareAt": 250,
+    "available": true,
+    "image": "assets/catalog/kayali-28-10ml-light-blue-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-6896.jpg?v=1792006510",
+    "source": "https://twinfragrance.shop/products/kayali-28-10ml-light-blue-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "sandale-wood-10ml",
+    "name": "SANDALE WOOD 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/sandale-wood-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/7189CCEB-0A4E-4DD4-B07C-689E00EA0472.png?v=1759527543",
+    "source": "https://twinfragrance.shop/products/sandale-wood-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "jazz-club-10ml",
+    "name": "JAZZ CLUB 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 90,
+    "compareAt": 150,
+    "available": true,
+    "image": "assets/catalog/jazz-club-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/E34A63E8-5354-4C2A-AA76-C6489018AA10.png?v=1759528300",
+    "source": "https://twinfragrance.shop/products/jazz-club-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "kayali-vanille-28-10-ml",
+    "name": "KAYALI VANILLE 28 10 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": 180,
+    "available": true,
+    "image": "assets/catalog/kayali-vanille-28-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-8923.jpg?v=1762167701",
+    "source": "https://twinfragrance.shop/products/kayali-vanille-28-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "prada-paradox-edp-10ml",
+    "name": "PRADA PARADOX EDP 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 120,
+    "compareAt": 180,
+    "available": true,
+    "image": "assets/catalog/prada-paradox-edp-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0818.png?v=1759693469",
+    "source": "https://twinfragrance.shop/products/prada-paradox-edp-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "burberry-her-edp-10ml",
+    "name": "BURBERRY HER EDP 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/burberry-her-edp-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/2082146D-6232-40E6-84CE-FD961836C928.png?v=1759694450",
+    "source": "https://twinfragrance.shop/products/burberry-her-edp-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "divine-10-ml",
+    "name": "DIVINE 10 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/divine-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-8926.jpg?v=1762167899",
+    "source": "https://twinfragrance.shop/products/divine-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "rayhaan-elixir-100-ml",
+    "name": "RAYHAAN ELIXIR 100 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 300,
+    "compareAt": 450,
+    "available": true,
+    "image": "assets/catalog/rayhaan-elixir-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/B74C1205-FFAE-41BB-A7F4-759A3225490D.png?v=1778707181",
+    "source": "https://twinfragrance.shop/products/rayhaan-elixir-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "stronger-with-you-intensely-100ml",
+    "name": "STRONGER WITH YOU INTENSELY 100ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 850,
+    "compareAt": 1200,
+    "available": false,
+    "image": "assets/catalog/stronger-with-you-intensely-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0954.png?v=1759792457",
+    "source": "https://twinfragrance.shop/products/stronger-with-you-intensely-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "hypnotic-poison-10-ml-libre-intense-10-ml",
+    "name": "Hypnotic poison 10 ml + libre intense 10 ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "pack-decante-gratuite-femmes"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 200,
+    "compareAt": 280,
+    "available": true,
+    "image": "assets/catalog/hypnotic-poison-10-ml-libre-intense-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-6237.jpg?v=1790848963",
+    "source": "https://twinfragrance.shop/products/hypnotic-poison-10-ml-libre-intense-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "stronger-with-you-intensely-50ml",
+    "name": "STRONGER WITH YOU INTENSELY 50ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "parfums-complets"
+    ],
+    "volume": "50 ml",
+    "price": 680,
+    "compareAt": 150,
+    "available": true,
+    "image": "assets/catalog/stronger-with-you-intensely-50ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3315.png?v=1765833079",
+    "source": "https://twinfragrance.shop/products/stronger-with-you-intensely-50ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "king-paradise-100-ml-without-you-100-ml-decante",
+    "name": "KING PARADISE 100 ML + WITHOUT YOU 100 ML + decante",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "parfums-complets"
+    ],
+    "volume": "100 ml + 100 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/king-paradise-100-ml-without-you-100-ml-decante.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-7224.jpg?v=1792964632",
+    "source": "https://twinfragrance.shop/products/king-paradise-100-ml-without-you-100-ml-decante",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "kayali-vanille-28-100-ml",
+    "name": "KAYALI VANILLE 28 100 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 1600,
+    "compareAt": 2000,
+    "available": true,
+    "image": "assets/catalog/kayali-vanille-28-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-2055.jpg?v=1762167106",
+    "source": "https://twinfragrance.shop/products/kayali-vanille-28-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "sauvage-elixir-10ml",
+    "name": "SAUVAGE ELIXIR 10ML",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 140,
+    "compareAt": 200,
+    "available": true,
+    "image": "assets/catalog/sauvage-elixir-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-2273.png?v=1763377583",
+    "source": "https://twinfragrance.shop/products/sauvage-elixir-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "stronger-with-you-absolutely-parfum-100ml",
+    "name": "STRONGER WITH YOU ABSOLUTELY PARFUM 100ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/stronger-with-you-absolutely-parfum-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/CF7E2B33-92F8-4D68-813D-4304302E703A.png?v=1759791920",
+    "source": "https://twinfragrance.shop/products/stronger-with-you-absolutely-parfum-100ml",
+    "recordedAt": "2026-11-29"
   },
   {
     "id": "libre-intense-10ml",
-    "name": "Libre Intense",
-    "house": "Yves Saint Laurent",
-    "category": "Femme",
+    "name": "LIBRE INTENSE 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "10-ml-femmes"
+    ],
     "volume": "10 ml",
     "price": 100,
-    "image": "assets/libre-intense-10ml.webp",
-    "source": "https://twinfragrance.shop/products/libre-intense-10ml",
+    "compareAt": 120,
+    "available": true,
+    "image": "assets/catalog/libre-intense-10ml.webp",
     "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/F2685DD6-2623-43A3-AF62-03C8137EFE6C.png?v=1759694487",
-    "originalTitle": "LIBRE INTENSE 10ML",
-    "recordedAt": "2026-11-28"
+    "source": "https://twinfragrance.shop/products/libre-intense-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "le-beau-paradise-garden-125ml",
+    "name": "LE BEAU PARADISE GARDEN 125ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "parfums-complets"
+    ],
+    "volume": "125 ml",
+    "price": 1300,
+    "compareAt": 1600,
+    "available": true,
+    "image": "assets/catalog/le-beau-paradise-garden-125ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/8DC12419-67FD-476A-B89E-16BEFF80B905.png?v=1759791943",
+    "source": "https://twinfragrance.shop/products/le-beau-paradise-garden-125ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "l-interdit-rouge-10ml",
+    "name": "L’INTERDIT ROUGE 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "black-friday",
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/l-interdit-rouge-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/80D291A4-5049-42AE-88FB-F16223AE47BF.png?v=1759693517",
+    "source": "https://twinfragrance.shop/products/l-interdit-rouge-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "white-writer-testeur-10-ml",
+    "name": "WRITER TESTEUR",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday",
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 150,
+    "compareAt": 180,
+    "available": true,
+    "image": "assets/catalog/white-writer-testeur-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/4161942B-8028-486B-B89B-433AB500E4AD.webp?v=1788267317",
+    "source": "https://twinfragrance.shop/products/white-writer-testeur-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "armani-code-parfum-10ml",
+    "name": "ARMANI CODE PARFUM 10ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "black-friday"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/armani-code-parfum-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG_8739.heic?v=1795793477",
+    "source": "https://twinfragrance.shop/products/armani-code-parfum-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "vanilla-powder",
+    "name": "Vanilla powder 10 ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes",
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 150,
+    "compareAt": 200,
+    "available": true,
+    "image": "assets/catalog/vanilla-powder.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-6248.jpg?v=1790864156",
+    "source": "https://twinfragrance.shop/products/vanilla-powder",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "summer-hummer",
+    "name": "Summer hummer",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/summer-hummer.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3446.jpg?v=1784750144",
+    "source": "https://twinfragrance.shop/products/summer-hummer",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "azzaro-edt",
+    "name": "AZZARO EDT",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 100,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/azzaro-edt.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-2887.jpg?v=1783787259",
+    "source": "https://twinfragrance.shop/products/azzaro-edt",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "vulcan-feu-10-mk",
+    "name": "VULCAN FEU 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 60,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/vulcan-feu-10-mk.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/1C3F86F6-2530-4DF3-ADD3-193401A7E80E.jpg?v=1782379630",
+    "source": "https://twinfragrance.shop/products/vulcan-feu-10-mk",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "art-of-universe-10-ml",
+    "name": "ART OF UNIVERSE 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 60,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/art-of-universe-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/B97013B0-B216-4285-A768-B706D71FEF4C.jpg?v=1782379630",
+    "source": "https://twinfragrance.shop/products/art-of-universe-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "versace-eros-edt-10-ml",
+    "name": "VERSACE EROS EDT 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/versace-eros-edt-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-7314.png?v=1777980284",
+    "source": "https://twinfragrance.shop/products/versace-eros-edt-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "acqua-di-jio-profondo-edp-10ml",
+    "name": "ACQUA DI JIO PROFONDO EDP 10ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 140,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/acqua-di-jio-profondo-edp-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-7486.jpg?v=1775301501",
+    "source": "https://twinfragrance.shop/products/acqua-di-jio-profondo-edp-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "stronger-with-you-spices-10-ml",
+    "name": "STRONGER WITH YOU SPICES 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 150,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/stronger-with-you-spices-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-5571.png?v=1772497796",
+    "source": "https://twinfragrance.shop/products/stronger-with-you-spices-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "you-oowerfully",
+    "name": "YOU OOWERFULLY 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 150,
+    "compareAt": 180,
+    "available": true,
+    "image": "assets/catalog/you-oowerfully.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-4218.jpg?v=1771493568",
+    "source": "https://twinfragrance.shop/products/you-oowerfully",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "liquid-brun-10ml",
+    "name": "LIQUID BRUN 10ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 50,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/liquid-brun-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-5250.png?v=1771251456",
+    "source": "https://twinfragrance.shop/products/liquid-brun-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "9pm-afnan-10-ml",
+    "name": "9PM AFNAN 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 60,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/9pm-afnan-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-5236.png?v=1771156904",
+    "source": "https://twinfragrance.shop/products/9pm-afnan-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "9pm-night-out",
+    "name": "9PM NIGHT OUT 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 80,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/9pm-night-out.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3954.jpg?v=1771107377",
+    "source": "https://twinfragrance.shop/products/9pm-night-out",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "tuxedo-ysl-10-ml",
+    "name": "TUXEDO YSL 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/tuxedo-ysl-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-4624.png?v=1769515871",
+    "source": "https://twinfragrance.shop/products/tuxedo-ysl-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "ardent-boadicea-the-victorious-10-ml",
+    "name": "ARDENT BOADICEA THE VICTORIOUS 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/ardent-boadicea-the-victorious-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-4424.png?v=1768821851",
+    "source": "https://twinfragrance.shop/products/ardent-boadicea-the-victorious-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "complex-boadicea-the-victorious-10-ml",
+    "name": "COMPLEX BOADICEA THE VICTORIOUS 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/complex-boadicea-the-victorious-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-4423.png?v=1768821779",
+    "source": "https://twinfragrance.shop/products/complex-boadicea-the-victorious-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "xerjoff-la-capitale-10-ml",
+    "name": "XERJOFF LA CAPITALE 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 450,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/xerjoff-la-capitale-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-4420.png?v=1768821731",
+    "source": "https://twinfragrance.shop/products/xerjoff-la-capitale-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "xerjoff-opera-10-ml-copie",
+    "name": "XERJOFF OPERA 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 350,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/xerjoff-opera-10-ml-copie.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/OPERA_png.png?v=1768821492",
+    "source": "https://twinfragrance.shop/products/xerjoff-opera-10-ml-copie",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "xerjoff-ouverture-10-ml",
+    "name": "XERJOFF OUVERTURE 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 350,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/xerjoff-ouverture-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/OUVRTURE_png.png?v=1768821456",
+    "source": "https://twinfragrance.shop/products/xerjoff-ouverture-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "xerjoff-more-than-words-10-ml",
+    "name": "XERJOFF MORE THAN WORDS 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 350,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/xerjoff-more-than-words-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/MORETHAN_png.png?v=1768821409",
+    "source": "https://twinfragrance.shop/products/xerjoff-more-than-words-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "xerjoff-soprano-gold-10-ml",
+    "name": "XERJOFF SOPRANO 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 350,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/xerjoff-soprano-gold-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/SOPRANO_png.png?v=1768821279",
+    "source": "https://twinfragrance.shop/products/xerjoff-soprano-gold-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "xerjoff-accento-gold-10-ml",
+    "name": "XERJOFF ACCENTO GOLD 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 350,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/xerjoff-accento-gold-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/ACCENTOGOLD_png.png?v=1768821239",
+    "source": "https://twinfragrance.shop/products/xerjoff-accento-gold-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "xerjoff-accento-10-ml",
+    "name": "XERJOFF ACCENTO 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 350,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/xerjoff-accento-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/ACCENTO_png.png?v=1768821201",
+    "source": "https://twinfragrance.shop/products/xerjoff-accento-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "god-of-fire-stephane-humbert-10-ml",
+    "name": "GOD OF FIRE STEPHANE HUMBERT 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes",
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 550,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/god-of-fire-stephane-humbert-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/BlackAndWhiteModernMMAAndBoxingEventInstagramPost2_png.png?v=1768820775",
+    "source": "https://twinfragrance.shop/products/god-of-fire-stephane-humbert-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "thierry-mugler-alien-edp",
+    "name": "THIERRY MUGLER ALIEN EDP",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 130,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/thierry-mugler-alien-edp.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3506.png?v=1766159401",
+    "source": "https://twinfragrance.shop/products/thierry-mugler-alien-edp",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "valentino-uomo-intense-10ml",
+    "name": "VALENTINO UOMO INTENSE 10ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 140,
+    "compareAt": 145,
+    "available": true,
+    "image": "assets/catalog/valentino-uomo-intense-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3486.png?v=1766149398",
+    "source": "https://twinfragrance.shop/products/valentino-uomo-intense-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "zoologiste-orchid-mantis-10-ml",
+    "name": "ZOOLOGISTE ORCHID MANtIS 10 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 700,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/zoologiste-orchid-mantis-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1930.jpg?v=1761993766",
+    "source": "https://twinfragrance.shop/products/zoologiste-orchid-mantis-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "zoologiste-dodo-jackfruit",
+    "name": "ZOOLOGISTE DODO JACKFRUIT",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 700,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/zoologiste-dodo-jackfruit.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1928.jpg?v=1761993632",
+    "source": "https://twinfragrance.shop/products/zoologiste-dodo-jackfruit",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "grand-soir-10-ml",
+    "name": "GRAND SOIR 10 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/grand-soir-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/5F8C5368-46D9-4CBE-8C93-DB070581DCEA.jpg?v=1761992930",
+    "source": "https://twinfragrance.shop/products/grand-soir-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "creed-oud-zarian-10-ml",
+    "name": "Creed OUD ZARIAN 10 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/creed-oud-zarian-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1914.jpg?v=1761991469",
+    "source": "https://twinfragrance.shop/products/creed-oud-zarian-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "oud-stallion-10-ml",
+    "name": "OUD STALlion 10 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 700,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/oud-stallion-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1910.jpg?v=1761991244",
+    "source": "https://twinfragrance.shop/products/oud-stallion-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "teroni",
+    "name": "TERONI 10 ML",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 450,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/teroni.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1900.jpg?v=1761990422",
+    "source": "https://twinfragrance.shop/products/teroni",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "angel-share-kylian-10-ml",
+    "name": "ANGEL SHARE 10 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/angel-share-kylian-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1784.jpg?v=1761753356",
+    "source": "https://twinfragrance.shop/products/angel-share-kylian-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "black-phantom-by-kilian-friend-10ml",
+    "name": "BLACK PHANTOM BY KILIAN FRIEND 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 700,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/black-phantom-by-kilian-friend-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/80B063A3-0FF0-44F0-AB88-4221F4DC8653.png?v=1759703371",
+    "source": "https://twinfragrance.shop/products/black-phantom-by-kilian-friend-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "yvs-myself-edp-100ml",
+    "name": "YSL MYSELF EDP 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 120,
+    "compareAt": 150,
+    "available": true,
+    "image": "assets/catalog/yvs-myself-edp-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/0EDE9CD5-96CC-441A-8882-C4D817AEDA64.png?v=1759791959",
+    "source": "https://twinfragrance.shop/products/yvs-myself-edp-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "dior-homme-intense-10ml",
+    "name": "DIOR HOMME INTENSE 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": 145,
+    "available": true,
+    "image": "assets/catalog/dior-homme-intense-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0753.png?v=1759527896",
+    "source": "https://twinfragrance.shop/products/dior-homme-intense-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "naxos-by-xerjoff-10ml",
+    "name": "NAXOS BY XERJOFF 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 350,
+    "compareAt": 350,
+    "available": true,
+    "image": "assets/catalog/naxos-by-xerjoff-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/BAF433D1-A75C-4649-8E9C-D9BE5F891B66.png?v=1759528022",
+    "source": "https://twinfragrance.shop/products/naxos-by-xerjoff-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "bleu-de-chanel-edp-10ml",
+    "name": "BLEU DE CHANEL EDP 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 140,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/bleu-de-chanel-edp-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/91F089EB-693A-476B-967D-4F11D74D9FBD.png?v=1759527794",
+    "source": "https://twinfragrance.shop/products/bleu-de-chanel-edp-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "erba-purra-by-xerjoff-10ml",
+    "name": "ERBA PURRA BY XERJOFF 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 300,
+    "compareAt": 350,
+    "available": true,
+    "image": "assets/catalog/erba-purra-by-xerjoff-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/BC524DA8-5210-4805-95DD-89F4BA1F5BC2.png?v=1759527765",
+    "source": "https://twinfragrance.shop/products/erba-purra-by-xerjoff-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "tom-ford-ombre-leather-10ml",
+    "name": "TOM FORD OMBRE LEATHER L EAU PARFUM 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 270,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/tom-ford-ombre-leather-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/F54F306E-C920-4BB6-8D08-CB7E8A4EF518.png?v=1759527731",
+    "source": "https://twinfragrance.shop/products/tom-ford-ombre-leather-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "stronger-with-you-absolutely-10ml",
+    "name": "STRONGER WITH YOU ABSOLUTELY 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 120,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/stronger-with-you-absolutely-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/E7564240-7986-439C-8FAA-3D51A121FC6E.png?v=1759527695",
+    "source": "https://twinfragrance.shop/products/stronger-with-you-absolutely-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "boss-bottled-absolu-10ml",
+    "name": "BOSS BOTTLED ABSOLU 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 140,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/boss-bottled-absolu-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/7DA86377-BDA1-47B7-AFFB-39C2E6D11DE5.png?v=1759527710",
+    "source": "https://twinfragrance.shop/products/boss-bottled-absolu-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "sauvage-edp-10ml",
+    "name": "SAUVAGE EDP 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/sauvage-edp-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/053EFD33-5B54-41C8-998A-2E85228085EE.png?v=1759527681",
+    "source": "https://twinfragrance.shop/products/sauvage-edp-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "le-male-collector-edition-10ml",
+    "name": "LE MALE COLLECTOR EDITION 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 175,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/le-male-collector-edition-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/4E24A138-197E-42B9-8687-EBE1049C9223.png?v=1759527655",
+    "source": "https://twinfragrance.shop/products/le-male-collector-edition-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "le-male-collector-christmas-10ml",
+    "name": "LE MALE COLLECTOR CHRISTMAS 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 165,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/le-male-collector-christmas-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/26852E61-3C35-4006-B207-79B9884B3085.png?v=1759527641",
+    "source": "https://twinfragrance.shop/products/le-male-collector-christmas-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "french-tobacco-10ml",
+    "name": "FRENCH TOBACCO 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 70,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/french-tobacco-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/4031787C-DD5A-4FA6-B42C-4C88F3E15D77.png?v=1759527618",
+    "source": "https://twinfragrance.shop/products/french-tobacco-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "9pm-rebel-10ml",
+    "name": "9PM REBEL 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 70,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/9pm-rebel-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/A318CCDA-8923-4F59-9220-C9C2F62ED55C.png?v=1759527599",
+    "source": "https://twinfragrance.shop/products/9pm-rebel-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "le-beau-paradise-garden-10ml",
+    "name": "LE BEAU PARADISE GARDEN 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 120,
+    "compareAt": 150,
+    "available": true,
+    "image": "assets/catalog/le-beau-paradise-garden-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/F5B24A30-1A57-4794-97AE-D6394B3D9694.png?v=1759527577",
+    "source": "https://twinfragrance.shop/products/le-beau-paradise-garden-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "nishane-hacivat-10ml",
+    "name": "NISHANE HACIVAT 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 350,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/nishane-hacivat-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/036EAB01-3FA8-4A39-B21C-A2E23CCF8D35.png?v=1759527491",
+    "source": "https://twinfragrance.shop/products/nishane-hacivat-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "creed-aventus-10ml",
+    "name": "CREED AVENTUS 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 400,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/creed-aventus-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/9AB4DFEB-FD66-46DD-98A3-6A8255E04BA7.png?v=1759527511",
+    "source": "https://twinfragrance.shop/products/creed-aventus-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "yvs-y-edp-10ml",
+    "name": "YSL Y EDP 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/yvs-y-edp-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/DA100274-74E9-4B47-B753-4475A5E39BE3.png?v=1759527443",
+    "source": "https://twinfragrance.shop/products/yvs-y-edp-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "club-de-nuit-intense-10ml",
+    "name": "CLUB DE NUIT INTENSE 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 50,
+    "compareAt": 70,
+    "available": true,
+    "image": "assets/catalog/club-de-nuit-intense-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/42909CA8-4223-4B72-948F-DF0BFD2D923D.png?v=1759527471",
+    "source": "https://twinfragrance.shop/products/club-de-nuit-intense-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "black-phantom-by-kilian-10ml",
+    "name": "BLACK PHANTOM BY KILIAN 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 700,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/black-phantom-by-kilian-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/5AE366BF-E3EF-4AF4-A1B6-024A88BD571F.png?v=1759527257",
+    "source": "https://twinfragrance.shop/products/black-phantom-by-kilian-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "stronger-with-you-intensly-10ml",
+    "name": "STRONGER WITH YOU INTENSLY 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 120,
+    "compareAt": 135,
+    "available": true,
+    "image": "assets/catalog/stronger-with-you-intensly-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/976A07B6-F724-4DC9-BBBD-7FBAC1D87F1B.png?v=1759527226",
+    "source": "https://twinfragrance.shop/products/stronger-with-you-intensly-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "maison-crivelli-oud-maracuja-10ml",
+    "name": "MAISON CRIVELLI OUD MARACUJA 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 450,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/maison-crivelli-oud-maracuja-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/FC0D14F7-A521-469D-A563-AD41727BFB59.png?v=1759527185",
+    "source": "https://twinfragrance.shop/products/maison-crivelli-oud-maracuja-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "light-blue-intense-10ml",
+    "name": "LIGHT BLUE INTENSE 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 130,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/light-blue-intense-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/486FD431-1ADF-40E2-8F62-F9E9C02572E5.png?v=1759527204",
+    "source": "https://twinfragrance.shop/products/light-blue-intense-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "maison-crivelli-safran-secret-10ml",
+    "name": "MAISON CRIVELLI SAFRAN SECRET 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 750,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/maison-crivelli-safran-secret-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0761.png?v=1759528214",
+    "source": "https://twinfragrance.shop/products/maison-crivelli-safran-secret-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "le-beau-parfum-10ml",
+    "name": "LE BEAU PARFUM 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 120,
+    "compareAt": 135,
+    "available": true,
+    "image": "assets/catalog/le-beau-parfum-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/CAF049E2-8998-4EA9-8476-296332C50812.png?v=1759527033",
+    "source": "https://twinfragrance.shop/products/le-beau-parfum-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "masa-kajal-10ml",
+    "name": "MASA KAJAL 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/masa-kajal-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/5E9A3644-D562-4937-94D8-D63F6BC96E3F.png?v=1759526910",
+    "source": "https://twinfragrance.shop/products/masa-kajal-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "lamar-by-kajal-edp-10ml",
+    "name": "LAMAR BY KAJAL EDP 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/lamar-by-kajal-edp-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/75B54FC2-AC27-4A41-9C3B-EEE746BA6BAF.png?v=1759526926",
+    "source": "https://twinfragrance.shop/products/lamar-by-kajal-edp-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "unique-e-luxury-soscentific-10ml",
+    "name": "UNIQUE’E LUXURY SOSCENTIFIC 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/unique-e-luxury-soscentific-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/AFD25DDF-9284-4EDA-A145-6BD78437B52E.png?v=1759525579",
+    "source": "https://twinfragrance.shop/products/unique-e-luxury-soscentific-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "unique-e-luxury-izmir-10ml",
+    "name": "UNIQUE’E LUXURY IZMIR 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/unique-e-luxury-izmir-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/AC930E11-730A-49EC-AD88-597D485FC411.png?v=1759526893",
+    "source": "https://twinfragrance.shop/products/unique-e-luxury-izmir-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "unique-s-luxury-beverly-hills-10ml",
+    "name": "UNIQUE’S LUXURY BEVERLY HILLS 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/unique-s-luxury-beverly-hills-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/876B762B-22B2-42F1-B030-5F110A522575.png?v=1759525557",
+    "source": "https://twinfragrance.shop/products/unique-s-luxury-beverly-hills-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "zingi-unique-e-luxury-10ml",
+    "name": "ZINGI UNIQUE’E LUXURY 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 400,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/zingi-unique-e-luxury-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/57C6F585-60B5-41AA-A779-D80A834ECA83.png?v=1759525523",
+    "source": "https://twinfragrance.shop/products/zingi-unique-e-luxury-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "richwood-by-xerjoff-10ml",
+    "name": "RICHWOOD BY XERJOFF 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 700,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/richwood-by-xerjoff-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/51ABE3AD-1FAD-4515-BAD1-D4791A8DA9AF.png?v=1759525483",
+    "source": "https://twinfragrance.shop/products/richwood-by-xerjoff-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "aquamarine-touch-the-fragrance-10ml",
+    "name": "AQUAMARINE TOUCH THE FRAGRANCE 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 350,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/aquamarine-touch-the-fragrance-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/E6614B90-F660-454C-9A19-06DFF3B24F4B.png?v=1759525465",
+    "source": "https://twinfragrance.shop/products/aquamarine-touch-the-fragrance-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "bianco-latte-10ml",
+    "name": "BIANCO LATTE 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 140,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/bianco-latte-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/F74723B9-D245-4CFC-AA6D-22026394F47C.png?v=1759525346",
+    "source": "https://twinfragrance.shop/products/bianco-latte-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "penhaligon-s-babylon-10ml",
+    "name": "PENHALIGON’S BABYLON 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes",
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 350,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/penhaligon-s-babylon-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0629.png?v=1759518331",
+    "source": "https://twinfragrance.shop/products/penhaligon-s-babylon-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "red-tobacco-10ml",
+    "name": "RED TOBACCO 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 140,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/red-tobacco-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/88183299-8A65-47D3-AEA3-78D0B98C78D0.png?v=1759517719",
+    "source": "https://twinfragrance.shop/products/red-tobacco-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "spice-bomb-extrem-10-ml",
+    "name": "SPICE BOMB EXTREM 10 ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 160,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/spice-bomb-extrem-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0559.png?v=1759489632",
+    "source": "https://twinfragrance.shop/products/spice-bomb-extrem-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "ombre-leather-10-ml",
+    "name": "OMBRE LEATHER EDP 10 ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-hommes"
+    ],
+    "volume": "10 ml",
+    "price": 250,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/ombre-leather-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0557.png?v=1759489567",
+    "source": "https://twinfragrance.shop/products/ombre-leather-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "kayali-marshmallow-81",
+    "name": "KAYALI MARSHMALLOW 10ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 180,
+    "compareAt": 190,
+    "available": true,
+    "image": "assets/catalog/kayali-marshmallow-81.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3316.jpg?v=1770077549",
+    "source": "https://twinfragrance.shop/products/kayali-marshmallow-81",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "hypnotic-poison-10ml",
+    "name": "HYPNOTIC POISON 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": 140,
+    "available": true,
+    "image": "assets/catalog/hypnotic-poison-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/EF9F354F-8963-4B3E-8D7D-09A6C148F2E6.png?v=1759693589",
+    "source": "https://twinfragrance.shop/products/hypnotic-poison-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "la-belle-eau-de-parfum-10-ml",
+    "name": "LA BELLE EDP 10 ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 140,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/la-belle-eau-de-parfum-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/WhatsAppImage2025-10-09a11.18.30_bddfe459.jpg?v=1760005130",
+    "source": "https://twinfragrance.shop/products/la-belle-eau-de-parfum-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "bianco-latte-10ml-1",
+    "name": "BIANCO LATTE 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 140,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/bianco-latte-10ml-1.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/E5D46AD7-B2BB-48C3-BD5D-D39890149851.png?v=1759693640",
+    "source": "https://twinfragrance.shop/products/bianco-latte-10ml-1",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "devotion-d-g-women-10ml",
+    "name": "DEVOTION D&G WOMEN 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 100,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/devotion-d-g-women-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/BD8A2B4E-479E-4ABD-83E3-5CA915F76048.png?v=1759693843",
+    "source": "https://twinfragrance.shop/products/devotion-d-g-women-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "d-g-light-blue-edt-10ml",
+    "name": "D&G LIGHT BLUE WOMEN EDT 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 50,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/d-g-light-blue-edt-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/73E07730-5E97-4CFD-819A-EFFA3FE1CFBA.png?v=1759694557",
+    "source": "https://twinfragrance.shop/products/d-g-light-blue-edt-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "delina-exclusif-10ml",
+    "name": "DELINA EXCLUSIF 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 400,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/delina-exclusif-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/16896CBE-9E10-449C-8336-CCBAB38E4740.png?v=1759695994",
+    "source": "https://twinfragrance.shop/products/delina-exclusif-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "tom-ford-ombre-leather-le-parfum-10ml",
+    "name": "TOM FORD OMBRE LEATHER LE PARFUM 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 270,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/tom-ford-ombre-leather-le-parfum-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/320B4068-9820-4DA0-81D8-2A9BD8CDB0CF.png?v=1759695835",
+    "source": "https://twinfragrance.shop/products/tom-ford-ombre-leather-le-parfum-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "ombre-nomade-10-ml",
+    "name": "OMBRE NOMADE 10 ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/ombre-nomade-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/5C81E615-58D4-4D66-BA95-B62FFAD3B27D.png?v=1759695049",
+    "source": "https://twinfragrance.shop/products/ombre-nomade-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "ombre-leather-edp-10-ml",
+    "name": "OMBRE LEATHER EDP 10 ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 250,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/ombre-leather-edp-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0855.png?v=1759695799",
+    "source": "https://twinfragrance.shop/products/ombre-leather-edp-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "rouge-malachite-10ml",
+    "name": "ROUGE MALACHITE 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 400,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/rouge-malachite-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/5172631C-9D80-4817-AC04-3E694155C1E9.png?v=1759693568",
+    "source": "https://twinfragrance.shop/products/rouge-malachite-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "idole-edp-10-ml",
+    "name": "IDOLE EDP 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 140,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/idole-edp-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-6927.jpg?v=1774515022",
+    "source": "https://twinfragrance.shop/products/idole-edp-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "l-imperatrice-10-ml",
+    "name": "L’IMPERATRICE 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "10-ml-femmes"
+    ],
+    "volume": "10 ml",
+    "price": 50,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/l-imperatrice-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-7202.png?v=1777490502",
+    "source": "https://twinfragrance.shop/products/l-imperatrice-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "arabian-tonka-10-ml-male-elxir-10-ml-intensly-10-ml",
+    "name": "ARABIAN TONKA 10 ML +MALE ELXIR 10 ML +INTENSLY 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml + 10 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/arabian-tonka-10-ml-male-elxir-10-ml-intensly-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/6B2AB4C4-5536-4A43-84E7-9C2DC4B0A91D.jpg?v=1794068305",
+    "source": "https://twinfragrance.shop/products/arabian-tonka-10-ml-male-elxir-10-ml-intensly-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "ultra-male-arabian-tonka",
+    "name": "ULTRA MALE 10 ML ARABIAN TONKA 10 ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 220,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/ultra-male-arabian-tonka.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/622C27F4-BBF2-4BEF-A0EF-ED04C75A5F9B.jpg?v=1793636978",
+    "source": "https://twinfragrance.shop/products/ultra-male-arabian-tonka",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "arabian-tonka-10-ml-y-edp-10ml-intensly-10-ml",
+    "name": "ARABIAN TONKA 10 ML + Y EDP 10ML + INTENSLY 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml + 10 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/arabian-tonka-10-ml-y-edp-10ml-intensly-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-7240.jpg?v=1793029466",
+    "source": "https://twinfragrance.shop/products/arabian-tonka-10-ml-y-edp-10ml-intensly-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "male-parfum-10-ml-my-self",
+    "name": "MALE PARFUM 10 ML + MY SELF 10 ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/male-parfum-10-ml-my-self.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-6547.jpg?v=1791474478",
+    "source": "https://twinfragrance.shop/products/male-parfum-10-ml-my-self",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "intensly-10-ml-jazzclub-10-ml",
+    "name": "Intensly 10 ML + jazzclub 10 ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/intensly-10-ml-jazzclub-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-6220.jpg?v=1790811643",
+    "source": "https://twinfragrance.shop/products/intensly-10-ml-jazzclub-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "ateek-10-ml-azzaro-edt-10-ml",
+    "name": "ATEEK 10 ML+ AZZARO EDT 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 120,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/ateek-10-ml-azzaro-edt-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-6390.jpg?v=1791207535",
+    "source": "https://twinfragrance.shop/products/ateek-10-ml-azzaro-edt-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "10-ml-intensly-10ml-bianco-latte",
+    "name": "10 ML INTENSLY + 10ML BIANCO LATTE",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/10-ml-intensly-10ml-bianco-latte.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-2240.jpg?v=1767565677",
+    "source": "https://twinfragrance.shop/products/10-ml-intensly-10ml-bianco-latte",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "pack-le-male-elixir-swy-intensely",
+    "name": "PACK LE MALE ELIXIR + SWY INTENSELY",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/pack-le-male-elixir-swy-intensely.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3660.jpg?v=1766603632",
+    "source": "https://twinfragrance.shop/products/pack-le-male-elixir-swy-intensely",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "10-ml-intensly-10-ml-dior-homme-intense-liv-grt",
+    "name": "10 ML INTENSLY + 10 ML DIOR HOMME INTENSE LIV GRT",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/10-ml-intensly-10-ml-dior-homme-intense-liv-grt.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-2390.jpg?v=1767873633",
+    "source": "https://twinfragrance.shop/products/10-ml-intensly-10-ml-dior-homme-intense-liv-grt",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "pack-stronger-with-you-le-male-le-parfum",
+    "name": "PACK STRONGER WITH YOU + LE MALE LE PARFUM",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 220,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/pack-stronger-with-you-le-male-le-parfum.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/35802F09-9C60-49D7-8EBD-E0AFE7854942.jpg?v=1765970523",
+    "source": "https://twinfragrance.shop/products/pack-stronger-with-you-le-male-le-parfum",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "pack-bianco-latte-le-male-le-parfum",
+    "name": "PACK BIANCO LATTE + LE MALE LE PARFUM",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 220,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/pack-bianco-latte-le-male-le-parfum.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/080E0E43-FD76-478B-93B4-F5A2564ECC63.jpg?v=1765974067",
+    "source": "https://twinfragrance.shop/products/pack-bianco-latte-le-male-le-parfum",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "my-self-9pm",
+    "name": "My self + 9pm",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 120,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/my-self-9pm.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-4151.jpg?v=1785845549",
+    "source": "https://twinfragrance.shop/products/my-self-9pm",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "jazz-club-10-ml-liquid-brun-10-ml",
+    "name": "JAZZ CLUB 10 ML + LIQUID BRUN 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuit"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 170,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/jazz-club-10-ml-liquid-brun-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-4525.jpg?v=1786615732",
+    "source": "https://twinfragrance.shop/products/jazz-club-10-ml-liquid-brun-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "pack-limperatrice-light-blue-femme",
+    "name": "Pack LIMPERATRICE +LIGHT BLUE femme",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuite-femmes"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 99,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/pack-limperatrice-light-blue-femme.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-8272.jpg?v=1776715953",
+    "source": "https://twinfragrance.shop/products/pack-limperatrice-light-blue-femme",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "idole-kayali-marchmello-grt",
+    "name": "IDOLE + KAYALI MARCHMELLO + GRT",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuite-femmes"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 240,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/idole-kayali-marchmello-grt.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-6866.jpg?v=1774365138",
+    "source": "https://twinfragrance.shop/products/idole-kayali-marchmello-grt",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "libre-interdit-burberry-kayali",
+    "name": "LIBRE + INTERDIT + BURBERRY + KAYALI",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuite-femmes"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/libre-interdit-burberry-kayali.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3563.jpg?v=1770553513",
+    "source": "https://twinfragrance.shop/products/libre-interdit-burberry-kayali",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "pack-belle-paradise-limprratrice-light-blue",
+    "name": "PACK BELLE PARADISE + LIMPRRATRICE + LIGHT BLUE",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuite-femmes"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 200,
+    "compareAt": 220,
+    "available": true,
+    "image": "assets/catalog/pack-belle-paradise-limprratrice-light-blue.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3364.jpg?v=1784546899",
+    "source": "https://twinfragrance.shop/products/pack-belle-paradise-limprratrice-light-blue",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "libre-intense-10-ml-imperatrice-10-ml",
+    "name": "LIBRE INTENSE 10 ML + IMPERATRICE 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "pack-decante-gratuite-femmes"
+    ],
+    "volume": "10 ml + 10 ml",
+    "price": 170,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/libre-intense-10-ml-imperatrice-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-4527.jpg?v=1786615879",
+    "source": "https://twinfragrance.shop/products/libre-intense-10-ml-imperatrice-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "absolue-vanille-100ml",
+    "name": "ABSOLUE VANILLE 90ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "90 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/absolue-vanille-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-6946.jpg?v=1792160024",
+    "source": "https://twinfragrance.shop/products/absolue-vanille-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "momento-riffs-100ml",
+    "name": "MOMENTO RIFFS 100ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/momento-riffs-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-5297.png?v=1771342322",
+    "source": "https://twinfragrance.shop/products/momento-riffs-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "elisya-vanille",
+    "name": "ELYSIA VANILLE",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/elisya-vanille.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-5278.jpg?v=1788295342",
+    "source": "https://twinfragrance.shop/products/elisya-vanille",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "elysia-pistashio",
+    "name": "ELYSIA PISTASHIO",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/elysia-pistashio.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-5282.jpg?v=1788295585",
+    "source": "https://twinfragrance.shop/products/elysia-pistashio",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "urban-man-elexir-100ml",
+    "name": "URBAN MAN ELEXIR 100ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 250,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/urban-man-elexir-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-5276.jpg?v=1788295096",
+    "source": "https://twinfragrance.shop/products/urban-man-elexir-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "without-you-100-ml",
+    "name": "Without you 100 ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 150,
+    "compareAt": 200,
+    "available": true,
+    "image": "assets/catalog/without-you-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/67661AD7-C4B1-4E78-A5F2-BAAADAA863B2.webp?v=1783511836",
+    "source": "https://twinfragrance.shop/products/without-you-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "dupe-light-blue-femme",
+    "name": "Dupe Light blue femme",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 150,
+    "compareAt": 180,
+    "available": true,
+    "image": "assets/catalog/dupe-light-blue-femme.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/7ED91B56-870E-47B8-961D-E5F86A0FD9B6.jpg?v=1783346304",
+    "source": "https://twinfragrance.shop/products/dupe-light-blue-femme",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "clive-christian-jump-up-and-kiss-me",
+    "name": "CLIVE CHRISTIAN JUMP UP AND KISS ME",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 5500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/clive-christian-jump-up-and-kiss-me.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-8027.png?v=1780667856",
+    "source": "https://twinfragrance.shop/products/clive-christian-jump-up-and-kiss-me",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "rosendo-mateu-n5",
+    "name": "ROSENDO MATEU N5 100ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 2500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/rosendo-mateu-n5.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-8025.png?v=1780667766",
+    "source": "https://twinfragrance.shop/products/rosendo-mateu-n5",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "frederic-malle-100-ml",
+    "name": "FREDERIC MALLE 100 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 3200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/frederic-malle-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-8023.png?v=1780667662",
+    "source": "https://twinfragrance.shop/products/frederic-malle-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "musk-of-flowers",
+    "name": "Musk Of Flowers 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/musk-of-flowers.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Untitleddesign.png?v=1780662216",
+    "source": "https://twinfragrance.shop/products/musk-of-flowers",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "choco-violette-2",
+    "name": "Choco Violette 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/choco-violette-2.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Untitleddesign_png.png?v=1780662287",
+    "source": "https://twinfragrance.shop/products/choco-violette-2",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "black-vanilla",
+    "name": "Black Vanilla 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/black-vanilla.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost2_png.png?v=1780663079",
+    "source": "https://twinfragrance.shop/products/black-vanilla",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "gold-aoud",
+    "name": "Gold Aoud 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/gold-aoud.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost3_png.png?v=1780663174",
+    "source": "https://twinfragrance.shop/products/gold-aoud",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "black-gold",
+    "name": "Black Gold 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/black-gold.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost4_png.png?v=1780663414",
+    "source": "https://twinfragrance.shop/products/black-gold",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "instant-crush",
+    "name": "Instant Crush 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/instant-crush.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost5_png.png?v=1780663535",
+    "source": "https://twinfragrance.shop/products/instant-crush",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "saharian-wind",
+    "name": "Saharian Wind 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/saharian-wind.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost7_png.png?v=1780663779",
+    "source": "https://twinfragrance.shop/products/saharian-wind",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "aoud-s",
+    "name": "Aoud S 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/aoud-s.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost9_png.png?v=1780663949",
+    "source": "https://twinfragrance.shop/products/aoud-s",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "pink-roses",
+    "name": "Pink Roses 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/pink-roses.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost10_png.png?v=1780664044",
+    "source": "https://twinfragrance.shop/products/pink-roses",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "aoud-blue-notes",
+    "name": "Aoud Blue Notes 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/aoud-blue-notes.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost11_png.png?v=1780664106",
+    "source": "https://twinfragrance.shop/products/aoud-blue-notes",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "juicy-flowers",
+    "name": "Juicy Flowers 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/juicy-flowers.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost12_png.png?v=1780664210",
+    "source": "https://twinfragrance.shop/products/juicy-flowers",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "deep-forest",
+    "name": "Deep Forest 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/deep-forest.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost13_png.png?v=1780664292",
+    "source": "https://twinfragrance.shop/products/deep-forest",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "velvet-vanilla",
+    "name": "Velvet Vanilla 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/velvet-vanilla.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost14_png.png?v=1780664354",
+    "source": "https://twinfragrance.shop/products/velvet-vanilla",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "aoud-line",
+    "name": "Aoud Line 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/aoud-line.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost15_png.png?v=1780664422",
+    "source": "https://twinfragrance.shop/products/aoud-line",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "aoud-cafe",
+    "name": "Aoud Cafe 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/aoud-cafe.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost16_png.png?v=1780664499",
+    "source": "https://twinfragrance.shop/products/aoud-cafe",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "wild-python",
+    "name": "Wild Python 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/wild-python.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost17_png.png?v=1780664560",
+    "source": "https://twinfragrance.shop/products/wild-python",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "wild-candy",
+    "name": "Wild Candy 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/wild-candy.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost18_png.png?v=1780664669",
+    "source": "https://twinfragrance.shop/products/wild-candy",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "rose-aoud-musk",
+    "name": "Rose Aoud & Musk 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/rose-aoud-musk.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost19_png.png?v=1780664750",
+    "source": "https://twinfragrance.shop/products/rose-aoud-musk",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "jasmin-exclusif",
+    "name": "Jasmin Exclusif 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/jasmin-exclusif.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost20_png.png?v=1780664874",
+    "source": "https://twinfragrance.shop/products/jasmin-exclusif",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "of-the-wild",
+    "name": "Of The Wild 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/of-the-wild.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost21_png.png?v=1780665013",
+    "source": "https://twinfragrance.shop/products/of-the-wild",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "so-blue",
+    "name": "So Blue 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/so-blue.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost22_png.png?v=1780665102",
+    "source": "https://twinfragrance.shop/products/so-blue",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "wild-rose-aoud",
+    "name": "Wild Rose Aoud 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/wild-rose-aoud.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost23_png.png?v=1780665169",
+    "source": "https://twinfragrance.shop/products/wild-rose-aoud",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "black-noir",
+    "name": "Black Noir 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/black-noir.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost24_png.png?v=1780665266",
+    "source": "https://twinfragrance.shop/products/black-noir",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "midnight-gold",
+    "name": "Midnight Gold 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/midnight-gold.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost25_png.png?v=1780665451",
+    "source": "https://twinfragrance.shop/products/midnight-gold",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "mancera-gold-prestigium",
+    "name": "Mancera Gold Prestigium 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/mancera-gold-prestigium.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost26_png.png?v=1780665573",
+    "source": "https://twinfragrance.shop/products/mancera-gold-prestigium",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "aoud-exclusif",
+    "name": "Aoud Exclusif 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/aoud-exclusif.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost27_png.png?v=1780665634",
+    "source": "https://twinfragrance.shop/products/aoud-exclusif",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "fig-extasy",
+    "name": "Fig Extasy 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/fig-extasy.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost28_png.png?v=1780665706",
+    "source": "https://twinfragrance.shop/products/fig-extasy",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "royal-vanilla",
+    "name": "Royal Vanilla 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/royal-vanilla.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost30_png.png?v=1780665840",
+    "source": "https://twinfragrance.shop/products/royal-vanilla",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "loveley-garden",
+    "name": "Lovely Garden 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/loveley-garden.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost32_png.png?v=1780665976",
+    "source": "https://twinfragrance.shop/products/loveley-garden",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "choco-violette-1",
+    "name": "Choco Violette 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/choco-violette-1.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost33_png.png?v=1780666045",
+    "source": "https://twinfragrance.shop/products/choco-violette-1",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "amber-fever",
+    "name": "Amber Fever 120 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/amber-fever.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/Brown3DCoffeeshopBuy1get1freePromoadforInstagramPost34_png.png?v=1780666113",
+    "source": "https://twinfragrance.shop/products/amber-fever",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "9pm-rebel-100-ml",
+    "name": "9PM REBEL 100 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 550,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/9pm-rebel-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/52402F18-149B-4072-9CD5-960E7955A814.png?v=1779634671",
+    "source": "https://twinfragrance.shop/products/9pm-rebel-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "erba-gold-tester-100ml",
+    "name": "Erba gold tester 100ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 2000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/erba-gold-tester-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-9769.jpg?v=1779183103",
+    "source": "https://twinfragrance.shop/products/erba-gold-tester-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "tester-erba-pura-100-ml",
+    "name": "Tester erba pura 100 ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 2000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/tester-erba-pura-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/BC524DA8-5210-4805-95DD-89F4BA1F5BC2.png?v=1759527765",
+    "source": "https://twinfragrance.shop/products/tester-erba-pura-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "jazz-club-100-ml",
+    "name": "Jazz club 100 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/jazz-club-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3505.png?v=1766159353",
+    "source": "https://twinfragrance.shop/products/jazz-club-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "beau-125-ml",
+    "name": "Beau 125 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "125 ml",
+    "price": 1400,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/beau-125-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/350A23A6-6B8A-4F23-B561-F129814B1080.png?v=1759793531",
+    "source": "https://twinfragrance.shop/products/beau-125-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "rayhaan-floriana-100-ml",
+    "name": "RAYHAAN FLORIANA 100 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 400,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/rayhaan-floriana-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/ED7D9C9B-74CC-474F-925A-9158034D4B85.png?v=1778707059",
+    "source": "https://twinfragrance.shop/products/rayhaan-floriana-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "parfums-de-marly-75ml",
+    "name": "PARFUMS DE MARLY MELIORA 75ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "75 ml",
+    "price": 3100,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/parfums-de-marly-75ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/73C3914B-B0EC-4AB5-8A89-059B9AA1986F.png?v=1778089829",
+    "source": "https://twinfragrance.shop/products/parfums-de-marly-75ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "parfums-de-marly-delina-exclusif-75ml",
+    "name": "PARFUMS DE MARLY DELINA EXCLUSIF 75ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "75 ml",
+    "price": 3100,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/parfums-de-marly-delina-exclusif-75ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/C947217C-40D5-42B4-AE23-A2BFB37B2B10.png?v=1778089800",
+    "source": "https://twinfragrance.shop/products/parfums-de-marly-delina-exclusif-75ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "parfums-de-marly-delina-75ml",
+    "name": "PARFUMS DE MARLY DELINA 75ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "75 ml",
+    "price": 3100,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/parfums-de-marly-delina-75ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/DFC929C7-340B-4F73-8490-799E631FA2B1.png?v=1778089770",
+    "source": "https://twinfragrance.shop/products/parfums-de-marly-delina-75ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "parfums-de-marly-valaya-exclusif-75ml",
+    "name": "PARFUMS DE MARLY VALAYA EXCLUSIF 75ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "75 ml",
+    "price": 3100,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/parfums-de-marly-valaya-exclusif-75ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/EB3C979B-C99B-463D-81E1-C6B3CE059E49.png?v=1778089725",
+    "source": "https://twinfragrance.shop/products/parfums-de-marly-valaya-exclusif-75ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "parfums-de-marly-haltone-125ml",
+    "name": "PARFUMS DE MARLY HALTONE 125ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "125 ml",
+    "price": 3200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/parfums-de-marly-haltone-125ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/E6994340-9F9F-4D13-8649-E1AEA672C354.png?v=1778089426",
+    "source": "https://twinfragrance.shop/products/parfums-de-marly-haltone-125ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "parfums-de-marly-125ml-1",
+    "name": "PARFUMS DE MARLY LAYTON EXCLUSIF 125ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "125 ml",
+    "price": 3200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/parfums-de-marly-125ml-1.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/CB94326C-7AF6-471F-A47A-A4A40B80DCF8.png?v=1778089397",
+    "source": "https://twinfragrance.shop/products/parfums-de-marly-125ml-1",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "parfums-de-marly-125ml",
+    "name": "PARFUMS DE MARLY SEDLEY 125ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "125 ml",
+    "price": 3200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/parfums-de-marly-125ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/20EFF39F-F9E0-4D69-9691-B00418C6F628.png?v=1778089360",
+    "source": "https://twinfragrance.shop/products/parfums-de-marly-125ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "parfums-de-marly-persival-125ml",
+    "name": "PARFUMS DE MARLY PERSIVAL 125ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "125 ml",
+    "price": 3200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/parfums-de-marly-persival-125ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/7C875C72-87FE-4512-9B92-4E94FB1A3E50.png?v=1778089338",
+    "source": "https://twinfragrance.shop/products/parfums-de-marly-persival-125ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "parfums-de-marly-greenly-125ml",
+    "name": "PARFUMS DE MARLY GREENLY 125ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "125 ml",
+    "price": 3200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/parfums-de-marly-greenly-125ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-7383.png?v=1778088779",
+    "source": "https://twinfragrance.shop/products/parfums-de-marly-greenly-125ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "parfums-de-marly-layton-125ml-1",
+    "name": "PARFUMS DE MARLY LAYTON 125ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "125 ml",
+    "price": 3200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/parfums-de-marly-layton-125ml-1.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-7385.png?v=1778088728",
+    "source": "https://twinfragrance.shop/products/parfums-de-marly-layton-125ml-1",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "kayali-100ml-2",
+    "name": "KAYALI PISTACHIO GELATO 100ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 2000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/kayali-100ml-2.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/78B6858D-6C0C-4984-965A-172842D730B1.png?v=1778088213",
+    "source": "https://twinfragrance.shop/products/kayali-100ml-2",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "kayali-100ml-1",
+    "name": "KAYALI JUICY APPLE 100ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 2000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/kayali-100ml-1.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/0219B96E-799E-4B04-892C-2CCBCE4C4F7E.png?v=1778088184",
+    "source": "https://twinfragrance.shop/products/kayali-100ml-1",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "kayali-100ml",
+    "name": "KAYALI FLEUR MAJESTY 100ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 2000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/kayali-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/29B75934-6133-4B21-9284-2778C80903DC.png?v=1778088138",
+    "source": "https://twinfragrance.shop/products/kayali-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "kayali-sparkling-lychee",
+    "name": "KAYALI SPARKLING LYCHEE 100ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 2000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/kayali-sparkling-lychee.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/65EF5556-8572-4A3A-BCA6-8A86DCA3588A.png?v=1778088061",
+    "source": "https://twinfragrance.shop/products/kayali-sparkling-lychee",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "coffret-gucci-flora-gorgeous-gardenia",
+    "name": "COFFRET GUCCI FLORA GORGEOUS GARDENIA",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 1600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/coffret-gucci-flora-gorgeous-gardenia.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-7368.png?v=1778087735",
+    "source": "https://twinfragrance.shop/products/coffret-gucci-flora-gorgeous-gardenia",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "coffret-gucci-flora-gorgeous-2",
+    "name": "COFFRET GUCCI FLORA GORGEOUS GARDENIA INTENSE",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 1600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/coffret-gucci-flora-gorgeous-2.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/C2E5F451-5CB3-4C5C-A74F-3C01C3EA4453.png?v=1778087650",
+    "source": "https://twinfragrance.shop/products/coffret-gucci-flora-gorgeous-2",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "coffret-gucci-flora-gorgeous-1",
+    "name": "COFFRET GUCCI FLORA GORGEOUS ORCHID",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 1600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/coffret-gucci-flora-gorgeous-1.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/9D3714C2-30BA-43BB-A347-177A7BE5ADC4.png?v=1778087620",
+    "source": "https://twinfragrance.shop/products/coffret-gucci-flora-gorgeous-1",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "coffret-gucci-flora-gorgeous",
+    "name": "COFFRET GUCCI FLORA GORGEOUS MAGNOLA",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 1600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/coffret-gucci-flora-gorgeous.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/4AB5FDFB-8194-4CAC-849D-79D8BFC58C33.png?v=1778087585",
+    "source": "https://twinfragrance.shop/products/coffret-gucci-flora-gorgeous",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "coffret-gucci-flora-gorgeous-jasmine",
+    "name": "COFFRET GUCCI FLORA GORGEOUS JASMINE",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 1600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/coffret-gucci-flora-gorgeous-jasmine.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/B3CE2503-2682-4968-A1AA-7C15495375DC.png?v=1778087315",
+    "source": "https://twinfragrance.shop/products/coffret-gucci-flora-gorgeous-jasmine",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "valontino-dina-coffret",
+    "name": "Valontino dina coffret",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 1600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/valontino-dina-coffret.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-9117.png?v=1778062815",
+    "source": "https://twinfragrance.shop/products/valontino-dina-coffret",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "vulcano-feu-100-ml",
+    "name": "VULCAN FEU 100 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 350,
+    "compareAt": 400,
+    "available": true,
+    "image": "assets/catalog/vulcano-feu-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-7201.jpg?v=1774957368",
+    "source": "https://twinfragrance.shop/products/vulcano-feu-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "9-pm-night-out",
+    "name": "9 pm night out 100 ml",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/9-pm-night-out.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3954.jpg?v=1771107377",
+    "source": "https://twinfragrance.shop/products/9-pm-night-out",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "replica-by-thefireplace",
+    "name": "REPLICA BY THE FIREPLACE",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "Format indiqué par TWINS",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/replica-by-thefireplace.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3505.png?v=1766159353",
+    "source": "https://twinfragrance.shop/products/replica-by-thefireplace",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "cedrat-boise-100ml",
+    "name": "CEDRAT BOISE 100ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 1200,
+    "compareAt": 1200,
+    "available": true,
+    "image": "assets/catalog/cedrat-boise-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/B8A0DA5B-2A57-400E-B8F2-5C5135EF5974.png?v=1759517703",
+    "source": "https://twinfragrance.shop/products/cedrat-boise-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "grand-soir-70-ml",
+    "name": "GRAND SOIR 70 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "70 ml",
+    "price": 3800,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/grand-soir-70-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/5F8C5368-46D9-4CBE-8C93-DB070581DCEA.jpg?v=1761992930",
+    "source": "https://twinfragrance.shop/products/grand-soir-70-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "angel-share-50-ml",
+    "name": "ANGEL SHARE 50 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "50 ml",
+    "price": 3800,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/angel-share-50-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1784.jpg?v=1761753356",
+    "source": "https://twinfragrance.shop/products/angel-share-50-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "teroni-50-ml",
+    "name": "TERONI 50 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "50 ml",
+    "price": 2000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/teroni-50-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1900.jpg?v=1761990422",
+    "source": "https://twinfragrance.shop/products/teroni-50-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "angel-share-100-ml",
+    "name": "ANGEL SHARE 100 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 5000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/angel-share-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1784.jpg?v=1761753356",
+    "source": "https://twinfragrance.shop/products/angel-share-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "you-amber-100-ml",
+    "name": "YOU AMBER 100 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 1600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/you-amber-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1745.jpg?v=1761735157",
+    "source": "https://twinfragrance.shop/products/you-amber-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "montale-infinity-100-ml",
+    "name": "MONTALE INFINITY 100 ml",
+    "house": "TWIN FRAGRANCE",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/montale-infinity-100-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-1742.jpg?v=1761734585",
+    "source": "https://twinfragrance.shop/products/montale-infinity-100-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "jpg-le-male-elixir-edp-125ml",
+    "name": "JPG LE MALE ELIXIR EDP 75ml",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "75 ml",
+    "price": 950,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/jpg-le-male-elixir-edp-125ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/62CB45CC-CD17-4115-B8C2-5675C0340C51.png?v=1759791931",
+    "source": "https://twinfragrance.shop/products/jpg-le-male-elixir-edp-125ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "scandale-pour-hommes-edt-100ml",
+    "name": "SCANDALE POUR HOMMES EDT 100ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 1200,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/scandale-pour-hommes-edt-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/8840FFD8-A47A-47BD-868F-588AC822AE8D.png?v=1759792003",
+    "source": "https://twinfragrance.shop/products/scandale-pour-hommes-edt-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "yvs-libre-intense-90ml",
+    "name": "YSL LIBRE INTENSE 90ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "90 ml",
+    "price": 1580,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/yvs-libre-intense-90ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/BBFC2BBD-BBDD-4698-AB96-7D19CB51AF25.png?v=1759792024",
+    "source": "https://twinfragrance.shop/products/yvs-libre-intense-90ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "stronger-with-you-tobacco-100ml",
+    "name": "STRONGER WITH YOU TOBACCO 100ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 1800,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/stronger-with-you-tobacco-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/3096F83F-5EA8-4EC8-92B0-D9ECB5036698.png?v=1759792041",
+    "source": "https://twinfragrance.shop/products/stronger-with-you-tobacco-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "sauvage-elixir-60ml",
+    "name": "SAUVAGE ELIXIR 60ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "60 ml",
+    "price": 1600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/sauvage-elixir-60ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/FD1F4F98-F053-4331-810F-88063C009CB8.png?v=1759792371",
+    "source": "https://twinfragrance.shop/products/sauvage-elixir-60ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "le-male-parfum-125ml",
+    "name": "LE MALE PARFUM 125ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "125 ml",
+    "price": 1600,
+    "compareAt": 1700,
+    "available": true,
+    "image": "assets/catalog/le-male-parfum-125ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0950.png?v=1759792396",
+    "source": "https://twinfragrance.shop/products/le-male-parfum-125ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "naxos-by-xerjoff-100ml",
+    "name": "NAXOS BY XERJOFF 100ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 3000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/naxos-by-xerjoff-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/B8D74FC5-6E93-43E7-990E-3FA5FBDF297E.png?v=1759792410",
+    "source": "https://twinfragrance.shop/products/naxos-by-xerjoff-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "divine-le-parfum-100ml",
+    "name": "DIVINE LE PARFUM 100ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 1500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/divine-le-parfum-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0952.png?v=1759792424",
+    "source": "https://twinfragrance.shop/products/divine-le-parfum-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "stronger-with-you-sandalwood-100ml",
+    "name": "STRONGER WITH YOU SANDALWOOD 100ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 1300,
+    "compareAt": 1500,
+    "available": true,
+    "image": "assets/catalog/stronger-with-you-sandalwood-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0953.png?v=1759792437",
+    "source": "https://twinfragrance.shop/products/stronger-with-you-sandalwood-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "nishane-hacivate-100ml",
+    "name": "NISHANE HACIVATE 100ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 3000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/nishane-hacivate-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0965.png?v=1759792919",
+    "source": "https://twinfragrance.shop/products/nishane-hacivate-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "parfums-de-marly-layton-125ml",
+    "name": "PARFUMS DE MARLY LAYTON 125ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "125 ml",
+    "price": 3000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/parfums-de-marly-layton-125ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/2CA6046E-5E63-42DF-BB66-9A90FEB025BF.png?v=1759792936",
+    "source": "https://twinfragrance.shop/products/parfums-de-marly-layton-125ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "creed-aventus-100ml",
+    "name": "CREED AVENTUS 100ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 3800,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/creed-aventus-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0967.png?v=1759792952",
+    "source": "https://twinfragrance.shop/products/creed-aventus-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "erba-pura-100ml",
+    "name": "ERBA PURA 100ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "100 ml",
+    "price": 3000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/erba-pura-100ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0970.png?v=1759792991",
+    "source": "https://twinfragrance.shop/products/erba-pura-100ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "mancera-french-riviera-120ml",
+    "name": "MANCERA FRENCH RIVIERA 120ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1300,
+    "compareAt": 1300,
+    "available": true,
+    "image": "assets/catalog/mancera-french-riviera-120ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0983.png?v=1759793423",
+    "source": "https://twinfragrance.shop/products/mancera-french-riviera-120ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "megamare-50ml",
+    "name": "MEGAMARE 50ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "50 ml",
+    "price": 2000,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/megamare-50ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0984.png?v=1759793440",
+    "source": "https://twinfragrance.shop/products/megamare-50ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "french-tobacco-200ml",
+    "name": "FRENCH TOBACCO 200ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "200 ml",
+    "price": 1600,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/french-tobacco-200ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/6018C5EF-4683-4897-989B-9A15B1DF8EED.png?v=1759793453",
+    "source": "https://twinfragrance.shop/products/french-tobacco-200ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "le-beau-edt-75ml",
+    "name": "LE BEAU EDT 75ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "75 ml",
+    "price": 850,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/le-beau-edt-75ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0987.png?v=1759793516",
+    "source": "https://twinfragrance.shop/products/le-beau-edt-75ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "le-beau-le-parfum-75ml",
+    "name": "LE BEAU LE PARFUM 75ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "75 ml",
+    "price": 950,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/le-beau-le-parfum-75ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/350A23A6-6B8A-4F23-B561-F129814B1080.png?v=1759793531",
+    "source": "https://twinfragrance.shop/products/le-beau-le-parfum-75ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "spice-bomb-extrem-90ml",
+    "name": "SPICE BOMB EXTREM 90ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "90 ml",
+    "price": 1300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/spice-bomb-extrem-90ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/17B2C031-E9CA-441D-B3FA-EC4EE34B0EED.png?v=1759793567",
+    "source": "https://twinfragrance.shop/products/spice-bomb-extrem-90ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "red-tobacco-120ml",
+    "name": "RED TOBACCO 120ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "120 ml",
+    "price": 1050,
+    "compareAt": 1250,
+    "available": true,
+    "image": "assets/catalog/red-tobacco-120ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0991.png?v=1759793582",
+    "source": "https://twinfragrance.shop/products/red-tobacco-120ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "l-interdit-rouge-80ml",
+    "name": "L’INTERDIT ROUGE 80ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "80 ml",
+    "price": 1400,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/l-interdit-rouge-80ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0992.png?v=1759793597",
+    "source": "https://twinfragrance.shop/products/l-interdit-rouge-80ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "prada-paradox-90ml",
+    "name": "PRADA PARADOX 90ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfums-complets"
+    ],
+    "volume": "90 ml",
+    "price": 1500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/prada-paradox-90ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-0993.png?v=1759793618",
+    "source": "https://twinfragrance.shop/products/prada-paradox-90ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "apple-brandy-by-kilian-10ml",
+    "name": "APPLE BRANDY BY KILIAN 10ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 550,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/apple-brandy-by-kilian-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3492.png?v=1766151038",
+    "source": "https://twinfragrance.shop/products/apple-brandy-by-kilian-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "baccarat-rouge-540-10ml",
+    "name": "BACCARAT ROUGE 540 10ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/baccarat-rouge-540-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3490.png?v=1766150335",
+    "source": "https://twinfragrance.shop/products/baccarat-rouge-540-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "initio-paragon-10ml",
+    "name": "INITIO PARAGON 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 450,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/initio-paragon-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/556B2088-7E98-4027-8569-935652B4E756.png?v=1759703392",
+    "source": "https://twinfragrance.shop/products/initio-paragon-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "oud-satin-mood-10ml",
+    "name": "OUD SATIN MOOD 10ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 550,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/oud-satin-mood-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/IMG-3531.png?v=1766228673",
+    "source": "https://twinfragrance.shop/products/oud-satin-mood-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "kurkdjian-paris-10-ml",
+    "name": "oud stalion 10 ML",
+    "house": "TWINS FRAGRANCE",
+    "categories": [
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 500,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/kurkdjian-paris-10-ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/EA89CACF-6A2A-4E49-8BAD-3CD80107E3D9.png?v=1765832625",
+    "source": "https://twinfragrance.shop/products/kurkdjian-paris-10-ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "pacific-chill-louis-vuitton-10ml",
+    "name": "PACIFIC CHILL LOUIS VUITTON 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 550,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/pacific-chill-louis-vuitton-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/3CDA3BF0-D0F3-4949-918C-C0D42CA4B2EF.png?v=1759703432",
+    "source": "https://twinfragrance.shop/products/pacific-chill-louis-vuitton-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "roja-elysium-10ml",
+    "name": "ROJA ELYSIUM 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 450,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/roja-elysium-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/9AD7D7C9-E21C-49C8-AAA8-6AD5C708E386.png?v=1759703448",
+    "source": "https://twinfragrance.shop/products/roja-elysium-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "unique-e-luxury-beverly-hills-exclusive-10ml",
+    "name": "UNIQUE’E LUXURY BEVERLY HILLS EXCLUSIVE 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 300,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/unique-e-luxury-beverly-hills-exclusive-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/0FBA1C92-6CF9-4474-A997-1B2E75583B09.png?v=1759703471",
+    "source": "https://twinfragrance.shop/products/unique-e-luxury-beverly-hills-exclusive-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "zoologist-camel-10ml",
+    "name": "ZOOLOGIST CAMEL 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 700,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/zoologist-camel-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/B854311F-6D24-4684-ABCE-B1D5083CF4FE.png?v=1759703490",
+    "source": "https://twinfragrance.shop/products/zoologist-camel-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "zoologist-panda-10ml",
+    "name": "ZOOLOGIST PANDA 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 700,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/zoologist-panda-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/C2EE2ED9-F863-4AD6-BCE2-CB52E55720E2.png?v=1759703508",
+    "source": "https://twinfragrance.shop/products/zoologist-panda-10ml",
+    "recordedAt": "2026-11-29"
+  },
+  {
+    "id": "zoologist-penguin-extrait-de-parfum-10ml",
+    "name": "ZOOLOGIST PENGUIN EXTRAIT DE PARFUM 10ML",
+    "house": "TWINS FRAGRANCES",
+    "categories": [
+      "parfum-de-niche"
+    ],
+    "volume": "10 ml",
+    "price": 700,
+    "compareAt": null,
+    "available": true,
+    "image": "assets/catalog/zoologist-penguin-extrait-de-parfum-10ml.webp",
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0684/9688/3802/files/6623D153-54A5-4B65-9223-63967BC9B934.png?v=1759703524",
+    "source": "https://twinfragrance.shop/products/zoologist-penguin-extrait-de-parfum-10ml",
+    "recordedAt": "2026-11-29"
   }
 ]
